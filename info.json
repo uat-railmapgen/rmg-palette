@@ -1,6 +1,6 @@
 {
   "component": "rmg-palette",
-  "version": "1.0.40.#2102.4c84a53c",
+  "version": "1.0.61.#2545-replace-eslint-prettier-with-biome.099846de",
   "environment": "UAT",
   "instance": "GitHub"
 }
